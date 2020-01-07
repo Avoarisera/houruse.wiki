@@ -1,0 +1,4 @@
+# test the footer
+---
+## what it will look like
+Voici  quelque information avant de commencer :
